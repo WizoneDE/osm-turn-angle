@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "OSM Turn Angles"
+  },
+  "extDescription": {
+    "message": "Zeigt im OSM-Editor iD an Kreuzungen Winkel und Abbiegerichtung wie OSRM, GraphHopper, Valhalla, OsmAnd. Nur Anzeige."
+  },
+  "extActionTitle": {
+    "message": "OSM Turn Angles – Einstellungen"
+  }
+}

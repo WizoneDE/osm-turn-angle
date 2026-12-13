@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "OSM Turn Angles"
+  },
+  "extDescription": {
+    "message": "Shows turn angles and directions at junctions in the OSM editor iD, as in OSRM, GraphHopper, Valhalla, OsmAnd. Display only."
+  },
+  "extActionTitle": {
+    "message": "OSM Turn Angles – settings"
+  }
+}
